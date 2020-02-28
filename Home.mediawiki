@@ -11,7 +11,8 @@ is an electronic health record(EHR) used in many hospitals in Ethiopia.
 A polling mediator to fetch disease registry data from SmartCare, does aggregation and pushes aggregated data to DHIS2. <br \>
 Polling is scheduled to run monthly. <br />
 
-Condition records are retrieved with a date range from SmartCare row by row (Check SmartCare Specifications). Then Categorization using disease is performed. Once this categorization is applied, a sub category using gender is performed. 
+Condition records are retrieved with a date range from SmartCare row by row (Check SmartCare Specifications). As per the specification of DHIS2, agregated data is stored for each disease records with in the disease registry data set. <br />
+Then Categorization using disease is performed. Once this categorization is applied, a sub category using gender is performed. This is then followed by further aggregation using patient age group.
 
 
 
