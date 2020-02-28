@@ -38,4 +38,152 @@ dataElements:
  }
 </code>
 
+=== Full List of categoryOptionCombo ===
 
+</code>
+{
+dataElement: "G3EvuuRAay2",
+period: "201201",
+orgUnit: "ib9TxVIjt3B",
+categoryOptionCombo: "CYNJysr5r93",
+attributeOptionCombo: "s5nzZjs0WUd",
+value: "65",
+storedBy: "103050021_PHCU_hit",
+created: "2019-10-29T07:52:15.000+0000",
+lastUpdated: "2019-10-29T07:52:15.000+0000",
+followup: false
+},
+{
+dataElement: "G3EvuuRAay2",
+period: "201201",
+orgUnit: "ib9TxVIjt3B",
+categoryOptionCombo: "UWUZ8Tr6h0m",
+attributeOptionCombo: "s5nzZjs0WUd",
+value: "58",
+storedBy: "103050021_PHCU_hit",
+created: "2019-10-29T07:52:15.000+0000",
+lastUpdated: "2019-10-29T07:52:15.000+0000",
+followup: false
+},
+{
+dataElement: "G3EvuuRAay2",
+period: "201201",
+orgUnit: "ib9TxVIjt3B",
+categoryOptionCombo: "aQNfi3OSCJB",
+attributeOptionCombo: "s5nzZjs0WUd",
+value: "11",
+storedBy: "103050021_PHCU_hit",
+created: "2019-10-29T07:52:15.000+0000",
+lastUpdated: "2019-10-29T07:52:15.000+0000",
+followup: false
+},
+{
+dataElement: "G3EvuuRAay2",
+period: "201201",
+orgUnit: "ib9TxVIjt3B",
+categoryOptionCombo: "TnOFX5D5Qjo",
+attributeOptionCombo: "s5nzZjs0WUd",
+value: "1",
+storedBy: "103050021_PHCU_hit",
+created: "2019-10-29T07:52:15.000+0000",
+lastUpdated: "2019-10-29T07:52:15.000+0000",
+followup: false
+},
+{
+dataElement: "G3EvuuRAay2",
+period: "201201",
+orgUnit: "ib9TxVIjt3B",
+categoryOptionCombo: "WrECL06zVeA",
+attributeOptionCombo: "s5nzZjs0WUd",
+value: "15",
+storedBy: "103050021_PHCU_hit",
+created: "2019-10-29T07:52:15.000+0000",
+lastUpdated: "2019-10-29T07:52:15.000+0000",
+followup: false
+},
+{
+dataElement: "G3EvuuRAay2",
+period: "201201",
+orgUnit: "ib9TxVIjt3B",
+categoryOptionCombo: "BwqbjDm3hhY",
+attributeOptionCombo: "s5nzZjs0WUd",
+value: "17",
+storedBy: "103050021_PHCU_hit",
+created: "2019-10-29T07:52:15.000+0000",
+lastUpdated: "2019-10-29T07:52:15.000+0000",
+followup: false
+},
+{
+dataElement: "G3EvuuRAay2",
+period: "201201",
+orgUnit: "ib9TxVIjt3B",
+categoryOptionCombo: "ZDTa17hJpOB",
+attributeOptionCombo: "s5nzZjs0WUd",
+value: "8",
+storedBy: "103050021_PHCU_hit",
+created: "2019-10-29T07:52:15.000+0000",
+lastUpdated: "2019-10-29T07:52:15.000+0000",
+followup: false
+},
+{
+dataElement: "G3EvuuRAay2",
+period: "201201",
+orgUnit: "ib9TxVIjt3B",
+categoryOptionCombo: "c320cNK3wFH",
+attributeOptionCombo: "s5nzZjs0WUd",
+value: "0",
+storedBy: "103050021_PHCU_hit",
+created: "2019-10-29T07:52:15.000+0000",
+lastUpdated: "2019-10-29T07:52:15.000+0000",
+followup: false
+},
+{
+dataElement: "G3EvuuRAay2",
+period: "201201",
+orgUnit: "ib9TxVIjt3B",
+categoryOptionCombo: "X8QpQ0AUa9g",
+attributeOptionCombo: "s5nzZjs0WUd",
+value: "2",
+storedBy: "103050021_PHCU_hit",
+created: "2019-10-29T07:52:15.000+0000",
+lastUpdated: "2019-10-29T07:52:15.000+0000",
+followup: false
+},
+{
+dataElement: "G3EvuuRAay2",
+period: "201201",
+orgUnit: "ib9TxVIjt3B",
+categoryOptionCombo: "OfFSKnXhaBU",
+attributeOptionCombo: "s5nzZjs0WUd",
+value: "0",
+storedBy: "103050021_PHCU_hit",
+created: "2019-10-29T07:52:15.000+0000",
+lastUpdated: "2019-10-29T07:52:15.000+0000",
+followup: false
+},
+{
+dataElement: "G3EvuuRAay2",
+period: "201201",
+orgUnit: "ib9TxVIjt3B",
+categoryOptionCombo: "rUK6L6E2Toz",
+attributeOptionCombo: "s5nzZjs0WUd",
+value: "11",
+storedBy: "103050021_PHCU_hit",
+created: "2019-10-29T07:52:15.000+0000",
+lastUpdated: "2019-10-29T07:52:15.000+0000",
+followup: false
+},
+{
+dataElement: "G3EvuuRAay2",
+period: "201201",
+orgUnit: "ib9TxVIjt3B",
+categoryOptionCombo: "sOvBOGZBqa1",
+attributeOptionCombo: "s5nzZjs0WUd",
+value: "14",
+storedBy: "103050021_PHCU_hit",
+created: "2019-10-29T07:52:15.000+0000",
+lastUpdated: "2019-10-29T07:52:15.000+0000",
+followup: false
+}
+
+</code>
