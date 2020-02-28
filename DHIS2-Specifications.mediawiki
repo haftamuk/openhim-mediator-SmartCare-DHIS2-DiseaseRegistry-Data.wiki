@@ -1,0 +1,15 @@
+Reference: https://docs.dhis2.org/2.30/en/developer/html/webapi_data_values.html
+
+#Technical Inspections 
+##Data Set
+Data Set {
+id: "LNLZYbrGEh6",
+displayName: "Disease Registration"
+},
+
+##Organisation Unit 
+https://dhis.moh.gov.et/api/organisationUnits?query=ayder&format=json
+
+organisation Unit
+[{id: "AHdAtctd5ph",displayName: "Ayder Specialized Referral Hospital"},{id: "wNzV3qBAb4q",displayName: "Ayder WorHO"}]
+
