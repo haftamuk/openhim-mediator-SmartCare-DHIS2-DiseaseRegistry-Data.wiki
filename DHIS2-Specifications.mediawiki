@@ -1,15 +1,41 @@
 Reference: https://docs.dhis2.org/2.30/en/developer/html/webapi_data_values.html
 
-#Technical Inspections 
-##Data Set
+==Technical Inspections==
+===Data Set===
+<code>
 Data Set {
-id: "LNLZYbrGEh6",
-displayName: "Disease Registration"
-},
+     id: "LNLZYbrGEh6",
+     displayName: "Disease Registration"
+}
+</code>
 
-##Organisation Unit 
-https://dhis.moh.gov.et/api/organisationUnits?query=ayder&format=json
-
+===Organisation Unit===
+https://dhis.moh.gov.et/api/organisationUnits?query=ayder&format=json <br />
+<code>
 organisation Unit
-[{id: "AHdAtctd5ph",displayName: "Ayder Specialized Referral Hospital"},{id: "wNzV3qBAb4q",displayName: "Ayder WorHO"}]
+[
+ {
+   id: "AHdAtctd5ph",
+   displayName: "Ayder Specialized Referral Hospital"
+ },
+ {
+  id: "wNzV3qBAb4q",
+  displayName: "Ayder WorHO"
+ }
+]
+</code>
+
+
+
+===Data Elements===
+Sample Data element
+https://dhis.moh.gov.et/api/dataElements?query=Cholera&format=json <br />
+<code>
+dataElements: 
+ {
+  id: "MzSiqA0HdeP",
+  displayName: "A00-1 Cholera"
+ }
+</code>
+
 
