@@ -1,6 +1,6 @@
 FHIR Adapter is used to expose SmartCare data, i.e. Condition FHIR resource.
+
 == Condition Resource ==
-<code>
 {
   "resourceType": "Condition",
   "id": "1",
@@ -24,7 +24,6 @@ FHIR Adapter is used to expose SmartCare data, i.e. Condition FHIR resource.
   },
   "onsetDateTime": "2020-02-27T11:56:28+03:00"
 }
-</code>
 
 == Patient Record ==
 {
