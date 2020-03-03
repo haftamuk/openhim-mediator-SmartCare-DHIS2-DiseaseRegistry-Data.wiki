@@ -28,7 +28,7 @@ Then Categorization using disease is performed. Once this categorization is appl
      - go through the decision tree and increment the corresponding CONDITION-AGREGATED-DATA-JSON-OBJ element
     - CONTINOUE TO ITERATE OVER THE REMAINING LIST
 
-
+===Summery Decision Tree===
 
 ==Inspirations==
 Have a look at the following links:
