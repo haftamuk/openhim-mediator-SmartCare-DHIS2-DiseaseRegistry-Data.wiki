@@ -13,9 +13,23 @@ Polling is scheduled to run monthly. <br />
 
 Condition records are retrieved with a date range from SmartCare row by row (Check SmartCare Specifications). As per the specification of DHIS2, agregated data is stored for each disease records with in the disease registry data set. <br />
 Then Categorization using disease is performed. Once this categorization is applied, a sub category using gender is performed. This is then followed by further aggregation using patient age group.
+=== Implementation Logic ===
+ - Initialize a JSON object with elements to store disease, gender and all age categories: CONDITION-AGREGATED-DATA-JSON-OBJ
+ - Initialize a JSON object with elements to store disease, gender and all age categories: CONDITION-AGREGATED-DATA-JSON-OBJ
+ - iterate over sorted list of condition resources (sorted by disease name/code)
+   - check if current CONDITION-AGREGATED-DATA-JSON-OBJ disease element matches the current condition resource
+    - (TRUE)
+      - go through the decision tree and increment the corresponding CONDITION-JSON-OBJ element
+      - CONTINOUE TO ITERATE OVER THE REMAINING LIST
+    - (FALSE)
+      - submit current CONDITION-AGREGATED-DATA-JSON-OBJ contents to DHIS2
+      - reset content of CONDITION-AGREGATED-DATA-JSON-OBJ elements
+      - set CONDITION-AGREGATED-DATA-JSON-OBJ  disease element value to the current condition resource code
+     - go through the decision tree and increment the corresponding CONDITION-AGREGATED-DATA-JSON-OBJ element
+    - CONTINOUE TO ITERATE OVER THE REMAINING LIST
 
 
 
-Inspirations
+==Inspirations==
 Have a look at the following links:
 [Comprehensive Evaluation of Electronic Medical Record System Use and User Satisfaction at Five Low-Resource Setting Hospitals in Ethiopia](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4460264/)
