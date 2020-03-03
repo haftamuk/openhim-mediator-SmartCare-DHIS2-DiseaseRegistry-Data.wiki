@@ -1,4 +1,4 @@
-FHIR Adapter is used to expose SmartCare data, i.e. Condition FHIR resource.
+FHIR Adapter is used to expose SmartCare data. Only condition and Patient FHIR resources are exposed.
 
 == Condition Resource ==
 <pre>
