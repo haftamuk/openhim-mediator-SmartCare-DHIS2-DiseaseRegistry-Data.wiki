@@ -10,6 +10,18 @@ Data Set {
 </code>
 
 ===Organisation Unit===
+{{#ask:
+ [[Category:City]]
+ [[Located in::Germany]] 
+ |?Population
+ |?Area#km²=Area
+ |mainlabel=City
+ |format=json
+ |prettyprint=yes
+}}
+
+
+
 https://dhis.moh.gov.et/api/organisationUnits?query=ayder&format=json <br />
 <code>
 organisation Unit
