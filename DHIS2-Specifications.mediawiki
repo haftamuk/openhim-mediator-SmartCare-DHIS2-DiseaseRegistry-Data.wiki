@@ -2,29 +2,19 @@ Reference: https://docs.dhis2.org/2.30/en/developer/html/webapi_data_values.html
 
 ==Technical Inspections==
 ===Data Set===
-<code>
+<pre>
 Data Set {
      id: "LNLZYbrGEh6",
      displayName: "Disease Registration"
 }
-</code>
+</pre>
 
 ===Organisation Unit===
-{{#ask:
- [[Category:City]]
- [[Located in::Germany]] 
- |?Population
- |?Area#km²=Area
- |mainlabel=City
- |format=json
- |prettyprint=yes
-}}
-
-
 
 https://dhis.moh.gov.et/api/organisationUnits?query=ayder&format=json <br />
-<code>
 organisation Unit
+
+<pre>
 [
  {
    id: "AHdAtctd5ph",
@@ -35,24 +25,23 @@ organisation Unit
   displayName: "Ayder WorHO"
  }
 ]
-</code>
-
+</pre>
 
 
 ===Data Elements===
 Sample Data element
 https://dhis.moh.gov.et/api/dataElements?query=Cholera&format=json <br />
-<code>
+<pre>
 dataElements: 
  {
   id: "MzSiqA0HdeP",
   displayName: "A00-1 Cholera"
  }
-</code>
+</pre>
 
 === Full List of categoryOptionCombo ===
 
-</code>
+<pre>
 {
 dataElement: "G3EvuuRAay2",
 period: "201201",
@@ -198,4 +187,4 @@ lastUpdated: "2019-10-29T07:52:15.000+0000",
 followup: false
 }
 
-</code>
+</pre>
