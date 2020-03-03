@@ -1,4 +1,4 @@
-Welcome to the openhim-mediator-SmartCare-DHIS2-DiseaseRegistry-sync wiki! <br />
+Welcome to the openhim-mediator-SmartCare-DHIS2-DiseaseRegistry-Data wiki! <br />
 This mediator is used to sync data from [SmartCare](https://en.wikipedia.org/wiki/SmartCare) to [DHIS2](http://www.moh.gov.et/ejcc/en/dhis2). 
 =Introduction=
 ==SmartCare==
