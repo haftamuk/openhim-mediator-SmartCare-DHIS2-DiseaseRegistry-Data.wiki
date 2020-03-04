@@ -1,15 +1,16 @@
 Welcome to the openhim-mediator-SmartCare-DHIS2-DiseaseRegistry-Data wiki! <br />
 This mediator is used to pull data from [SmartCare](https://en.wikipedia.org/wiki/SmartCare), do data aggregation  and push it to [DHIS2](http://www.moh.gov.et/ejcc/en/dhis2). 
 =Introduction=
+
 ==SmartCare==
-is an electronic health record(EHR) used in many hospitals in Ethiopia.
+Is an electronic health record(EHR) used in many hospitals in Ethiopia.
 
 ==DHIS2==
- To over come health information challenges of data quality and information use, Ethiopia adopted DHIS2 to implement nationally.
+To over come health information challenges of data quality and information use, Ethiopia adopted DHIS2 to implement nationally.
 
 =Mediator Functions=
 A polling mediator to fetch disease registry data from SmartCare, does aggregation and pushes aggregated data to DHIS2. <br \>
-Polling is scheduled to run monthly. <br />
+Polling is scheduled to run monthly, though this could be scheduled to run in any specified range of time. <br />
 
 Condition records are retrieved with a date range from SmartCare row by row (Check SmartCare Specifications). As per the specification of DHIS2, agregated data is stored for each disease records with in the disease registry data set. <br />
 Then Categorization using disease is performed. Once this categorization is applied, a sub category using gender is performed. This is then followed by further aggregation using patient age group.
@@ -27,6 +28,8 @@ Then Categorization using disease is performed. Once this categorization is appl
       - set CONDITION-AGREGATED-DATA-JSON-OBJ  disease element value to the current condition resource code
      - go through the decision tree and increment the corresponding CONDITION-AGREGATED-DATA-JSON-OBJ element
     - CONTINOUE TO ITERATE OVER THE REMAINING LIST
+== Dicission Tree ==
+[[File:dia/Wiki.png|thumb|Dicission tree to build agregated data]]
 
 ==Summery Decision Tree==
 
