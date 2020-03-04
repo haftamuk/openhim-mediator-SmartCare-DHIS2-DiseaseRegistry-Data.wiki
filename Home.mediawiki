@@ -1,5 +1,5 @@
 Welcome to the openhim-mediator-SmartCare-DHIS2-DiseaseRegistry-Data wiki! <br />
-This mediator is used to sync data from [SmartCare](https://en.wikipedia.org/wiki/SmartCare) to [DHIS2](http://www.moh.gov.et/ejcc/en/dhis2). 
+This mediator is used to pull data from [SmartCare](https://en.wikipedia.org/wiki/SmartCare), do data aggregation  and push it to [DHIS2](http://www.moh.gov.et/ejcc/en/dhis2). 
 =Introduction=
 ==SmartCare==
 is an electronic health record(EHR) used in many hospitals in Ethiopia.
